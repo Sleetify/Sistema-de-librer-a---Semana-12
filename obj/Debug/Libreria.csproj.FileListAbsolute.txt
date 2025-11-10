@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\Libreria\Libreria\bin\Debug\Libreria.exe.config
+C:\Users\User\Desktop\Libreria\Libreria\bin\Debug\Libreria.exe
+C:\Users\User\Desktop\Libreria\Libreria\bin\Debug\Libreria.pdb
+C:\Users\User\Desktop\Libreria\Libreria\obj\Debug\Libreria.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Libreria\Libreria\obj\Debug\Libreria.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Libreria\Libreria\obj\Debug\Libreria.exe
+C:\Users\User\Desktop\Libreria\Libreria\obj\Debug\Libreria.pdb
+C:\Users\User\Desktop\Libreria\Libreria\obj\Debug\Libreria.exe.config
